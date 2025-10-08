@@ -16,7 +16,7 @@ SGR Deep Research is an open source, community-driven framework for automated re
 - [🚀 SGR: Quick Start](https://github.com/miteykons/double/wiki/%F0%9F%9A%80-SGR:-Quick-Start) - Get up and running
 - [⚙️ SGR: Configuration](https://github.com/miteykons/double/wiki/%E2%9A%99%EF%B8%8F-SGR:-Configuration) - Setup options
 - [📖 SGR: Summary table](https://github.com/miteykons/double/wiki/%F0%9F%93%8A-SGR:-Summary-table) - Understanding agents
-- [🔍 SGR: Main project](https://github.com/miteykons/double/wiki)
+- [🔍 SGR: Main project](https://github.com/miteykons/double/wiki) - Code&Docs
 
 **Development**
 - [🔌 SGR: Description API](https://github.com/miteykons/double/wiki/%F0%9F%94%8C-SGR:-Description-API) - Complete API docs

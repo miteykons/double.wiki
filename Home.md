@@ -57,16 +57,3 @@ We are looking for Volunteers of all skill levels.
 
 Check out our [Code Style Guide](Code-Style-Guide) and [Design guidelines](Design) and start hacking away!
 
-[Homepage](https://github.com/miteykons/double)— [Website](https://sgr-research.dev)— [Twitter](https://twitter.com/sgr_research)— [Merchandise](https://shop.sgr-research.dev)— [Discord](https://discord.gg/sgr-community)
-
----
-
-**Get a t-shirt!**
-
-Black SGR Deep Research t-shirt 
-
-**Get stickers!**
-
-SGR Deep Research stickers
-
-We have other stuff, **have a look!**

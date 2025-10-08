@@ -1,4 +1,4 @@
-### The Problem with Function Calling on Local Models (ReAct Agents)
+## The Problem with Function Calling on Local Models (ReAct Agents)
 
 **Reality Check:** Function Calling works great on OpenAI/Anthropic (80+ [BFCL](https://gorilla.cs.berkeley.edu/leaderboard.html) scores) but fails dramatically on local models \<32B parameters when using true ReAct agents with `tool_mode="auto"`, where the model itself decides when to call tools.
 
@@ -12,7 +12,7 @@
 
 **Note:** Our team is currently working on creating a specialized benchmark for SGR vs ReAct performance on smaller models. Initial testing confirms that the SGR pipeline enables even smaller models to follow complex task workflows.
 
-### SGR Solution: Forced Reasoning → Deterministic Execution
+## SGR Solution: Forced Reasoning → Deterministic Execution
 
 ```python
 # Phase 1: Structured Output reasoning (100% reliable)
@@ -23,7 +23,7 @@ reasoning = model.generate(format="json_schema")
 result = execute_plan(reasoning.actions)
 ```
 
-### Architecture by Model Size
+## Architecture by Model Size
 
 | Model Size | Recommended Approach         | FC Accuracy | Why Choose This         |
 | ---------- | ---------------------------- | ----------- | ----------------------- |
@@ -31,7 +31,7 @@ result = execute_plan(reasoning.actions)
 | **14-32B** | SGR + FC hybrid              | 45-65%      | Best of both worlds     |
 | **32B+**   | Native FC with SGR fallback  | 85%+        | FC works reliably       |
 
-### When to Use SGR vs Function Calling
+## When to Use SGR vs Function Calling
 
 | Use Case                        | Best Approach    | Why                                              |
 | ------------------------------- | ---------------- | ------------------------------------------------ |
@@ -42,7 +42,7 @@ result = execute_plan(reasoning.actions)
 | **External API interactions**   | Function Calling | Direct tool access pattern                       |
 | **Production monitoring**       | SGR              | All reasoning steps visible and loggable         |
 
-### Real-World Results
+## Real-World Results
 
 **Initial Testing Results:**
 
@@ -56,7 +56,7 @@ result = execute_plan(reasoning.actions)
 - Initial testing shows promising results for SGR on models as small as 4B parameters
 - Full metrics and performance comparison coming soon
 
-### Hybrid Approach: The Best of Both Worlds
+## Hybrid Approach: The Best of Both Worlds
 
 The optimal solution for many production systems is a hybrid approach:
 

@@ -1,4 +1,4 @@
-### Prerequisites
+## Prerequisites
 
 First, install UV (modern Python package manager):
 
@@ -9,7 +9,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 # powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-### Local Development
+## Local Development
 
 ```bash
 # 1. Setup configuration
@@ -23,7 +23,7 @@ uv sync
 uv run python sgr_deep_research
 ```
 
-### Docker Deployment
+## Docker Deployment
 
 ```bash
 # 1. Setup configuration

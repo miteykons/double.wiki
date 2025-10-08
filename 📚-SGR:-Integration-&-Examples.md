@@ -133,7 +133,7 @@ curl -X POST "http://localhost:8010/v1/chat/completions" \
   }'
 ```
 
-### 🔄 Agent Interruption & Clarification Flow
+### Agent Interruption & Clarification Flow
 
 When the agent needs clarification, it returns a unique agent ID in the streaming response model field. You can then continue the conversation using this agent ID.
 

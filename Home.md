@@ -6,25 +6,25 @@ SGR Deep Research is an open source, community-driven framework for automated re
 
 ## 🚀 Quick Start
 
-**New to SGR?** → [🚀 SGR: Quick Start](🚀-SGR:-Quick-Start)  
-**Need to configure?** → [⚙️ SGR: Configuration](⚙️-SGR:-Configuration)  
-**Want to see it in action?** → [👀 SGR: Demonstration](👀-SGR:-Demonstration)
+**New to SGR?** → [🚀 SGR: Quick Start](https://github.com/miteykons/double/wiki/%F0%9F%9A%80-SGR:-Quick-Start)  
+**Need to configure?** → [⚙️ SGR: Configuration](https://github.com/miteykons/double/wiki/%E2%9A%99%EF%B8%8F-SGR:-Configuration)  
+**Want to see it in action?** → [👀 SGR: Demonstration](https://github.com/miteykons/double/wiki/%F0%9F%91%80-SGR:-Demonstration)
 
 ## 📚 Documentation
 
 ### Getting Started
-- [🚀 SGR: Quick Start](🚀-SGR:-Quick-Start) - Get up and running
-- [⚙️ SGR: Configuration](⚙️-SGR:-Configuration) - Setup options
-- [📊 SGR: Summary table](📊-SGR:-Summary-table) - Understanding agents
+- [🚀 SGR: Quick Start](https://github.com/miteykons/double/wiki/%F0%9F%9A%80-SGR:-Quick-Start) - Get up and running
+- [⚙️ SGR: Configuration](https://github.com/miteykons/double/wiki/%E2%9A%99%EF%B8%8F-SGR:-Configuration) - Setup options
+- [📊 SGR: Summary table](https://github.com/miteykons/double/wiki/%F0%9F%93%8A-SGR:-Summary-table) - Understanding agents
 
 ### Development
-- [🔌 SGR: Description API](🔌-SGR:-Description-API) - Complete API docs
-- [📚 SGR: Integration & Examples](📚-SGR:-Integration-&-Examples) - Code examples
-- [📊 SGR: Agent's Workflow](📊-SGR:-Agent's-Workflow) - How agents work
+- [🔌 SGR: Description API](https://github.com/miteykons/double/wiki/%F0%9F%94%8C-SGR:-Description-API) - Complete API docs
+- [📚 SGR: Integration & Examples](https://github.com/miteykons/double/wiki/%F0%9F%93%9A-SGR:-Integration-&-Examples) - Code examples
+- [📊 SGR: Agent's Workflow](https://github.com/miteykons/double/wiki/%F0%9F%93%8A-SGR:-Agent's-Workflow) - How agents work
 
 ### Advanced
 - [🧠 SGR vs Function Calling: When to Use Each Approach](🧠-SGR-vs-Function-Calling:-When-to-Use-Each-Approach) - When to use what
-- [🚀 SGR: Future Development Plans](🚀-SGR:-Future-Development-Plans) - Roadmap
+- [🚀 SGR: Future Development Plans](https://github.com/miteykons/double/wiki/%F0%9F%9A%80-SGR:-Future-Development-Plans) - Roadmap
 
 ## 📖 Project Documentation
 

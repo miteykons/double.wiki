@@ -1,4 +1,4 @@
-### Setup Configuration File
+## 🔧 Setup Configuration File
 
 1. **Create config.yaml from template:**
 
@@ -50,7 +50,7 @@ prompts:
   system_prompt_file: "system_prompt.txt"  # System prompt file
 ```
 
-### Server Configuration
+## 🖥️ Server Configuration
 
 ```bash
 # Custom host and port

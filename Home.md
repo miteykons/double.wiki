@@ -55,5 +55,5 @@ Want to contribute?
 
 We are looking for Volunteers of all skill levels.
 
-Check out our [Code Style Guide](Code-Style-Guide) and [Design guidelines](Design) and start hacking away!
+Check out our [Contributing Rule](https://github.com/miteykons/double?tab=contributing-ov-file)
 

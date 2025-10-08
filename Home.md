@@ -49,6 +49,14 @@ Once SGR Deep Research is installed:
 * [Articles](Articles) Have you written a blog post/article that mentions SGR Deep Research?
 * And don't forget to follow us on [Twitter](https://twitter.com/sgr_research)!
 
+# Навигация по документации
+
+* [README](https://github.com/miteykons/double?tab=readme-ov-file) с общей информацией по проекту
+* [Нормы поведения](https://github.com/miteykons/double?tab=coc-ov-file) в сообществе
+* Если хочешь внести свой [вклад](https://github.com/miteykons/double?tab=contributing-ov-file) 
+* [Лицензия](https://github.com/miteykons/double?tab=License-1-ov-file) 
+* [Безопасность](https://github.com/miteykons/double?tab=security-ov-file)
+
 ## Help out!
 
 Want to contribute?

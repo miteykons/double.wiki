@@ -1,4 +1,3 @@
-🔌 API Reference
 
 SGR Deep Research provides a comprehensive REST API that is fully compatible with OpenAI's API format, making it easy to integrate with existing applications.
 

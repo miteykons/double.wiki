@@ -1,12 +1,12 @@
 
 SGR Deep Research provides a comprehensive REST API that is fully compatible with OpenAI's API format, making it easy to integrate with existing applications.
 
-### Base URL
+## 🔍 Base URL
 ```
 http://localhost:8010
 ```
 
-### Authentication
+## 🔍 Authentication
 No authentication required for local development. For production deployments, configure authentication as needed.
 
 ---
@@ -14,7 +14,7 @@ No authentication required for local development. For production deployments, co
 <details>
 <summary><strong>🏥 Health Check</strong> - Check API status and availability</summary>
 
-### GET `/health`
+## 🔍 GET `/health`
 
 Check if the API is running and healthy.
 
@@ -38,7 +38,7 @@ curl http://localhost:8010/health
 <details>
 <summary><strong>🤖 Available Models</strong> - Get list of supported agent models</summary>
 
-### GET `/v1/models`
+## 🔍 GET `/v1/models`
 
 Retrieve a list of available agent models.
 
@@ -82,7 +82,7 @@ curl http://localhost:8010/v1/models
 <details>
 <summary><strong>💬 Chat Completions</strong> - Main research endpoint with streaming support</summary>
 
-### POST `/v1/chat/completions`
+## 🔍 POST `/v1/chat/completions`
 
 Create a chat completion for research tasks. This is the main endpoint for interacting with SGR agents.
 
@@ -137,7 +137,7 @@ curl -X POST "http://localhost:8010/v1/chat/completions" \
 <details>
 <summary><strong>📋 Agent Management</strong> - List and monitor active agents</summary>
 
-### GET `/agents`
+## 🔍 GET `/agents`
 
 Get a list of all active agents.
 
@@ -173,7 +173,7 @@ curl http://localhost:8010/agents
 <details>
 <summary><strong>🔍 Agent State</strong> - Get detailed information about a specific agent</summary>
 
-### GET `/agents/{agent_id}/state`
+## 🔍 GET `/agents/{agent_id}/state`
 
 Get detailed state information for a specific agent.
 
@@ -210,7 +210,7 @@ curl http://localhost:8010/agents/sgr_agent_12345-67890-abcdef/state
 <details>
 <summary><strong>❓ Provide Clarification</strong> - Respond to agent clarification requests</summary>
 
-### POST `/agents/{agent_id}/provide_clarification`
+## 🔍 POST `/agents/{agent_id}/provide_clarification`
 
 Provide clarification to an agent that is waiting for input.
 

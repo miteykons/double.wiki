@@ -1,5 +1,3 @@
-## 📚 Integration & Examples
-
 <details>
 <summary>🚀 <strong>Python OpenAI Client Examples</strong> - Complete integration guide with streaming & clarifications</summary>
 

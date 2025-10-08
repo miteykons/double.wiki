@@ -12,17 +12,17 @@ SGR Deep Research is an open source, community-driven framework for automated re
 
 ## 📚 Documentation
 
-### Getting Started
+**Getting Started**
 - [🚀 SGR: Quick Start](https://github.com/miteykons/double/wiki/%F0%9F%9A%80-SGR:-Quick-Start) - Get up and running
 - [⚙️ SGR: Configuration](https://github.com/miteykons/double/wiki/%E2%9A%99%EF%B8%8F-SGR:-Configuration) - Setup options
 - [📊 SGR: Summary table](https://github.com/miteykons/double/wiki/%F0%9F%93%8A-SGR:-Summary-table) - Understanding agents
 
-### Development
+**Development**
 - [🔌 SGR: Description API](https://github.com/miteykons/double/wiki/%F0%9F%94%8C-SGR:-Description-API) - Complete API docs
 - [📚 SGR: Integration & Examples](https://github.com/miteykons/double/wiki/%F0%9F%93%9A-SGR:-Integration-&-Examples) - Code examples
 - [📊 SGR: Agent's Workflow](https://github.com/miteykons/double/wiki/%F0%9F%93%8A-SGR:-Agent's-Workflow) - How agents work
 
-### Advanced
+**Advanced**
 - [🧠 SGR vs Function Calling: When to Use Each Approach](https://github.com/miteykons/double/wiki/%F0%9F%A7%A0-SGR-vs-Function-Calling:-When-to-Use-Each-Approach) - When to use what
 - [🚀 SGR: Future Development Plans](https://github.com/miteykons/double/wiki/%F0%9F%9A%80-SGR:-Future-Development-Plans) - Roadmap
 

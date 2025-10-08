@@ -1,5 +1,3 @@
-## Quick Start
-
 ### Prerequisites
 
 First, install UV (modern Python package manager):

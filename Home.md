@@ -43,7 +43,7 @@ Once SGR Deep Research is installed:
 
 ## Community
 
-[Discord](https://discord.gg/sgr-community) [Telegram](https://t.me/sgr-community) [Twitter](https://twitter.com/sgr_research)
+[Telegram](https://t.me/sgr-community)
 
 * Read our user [Testimonials](Testimonials).
 * [Articles](Articles) Have you written a blog post/article that mentions SGR Deep Research?

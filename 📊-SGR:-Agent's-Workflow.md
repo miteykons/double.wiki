@@ -1,4 +1,4 @@
-### Agent Execution Sequence
+## 🧶 Agent Execution Sequence
 
 The following diagram shows the complete SGR agent workflow with interruption and clarification support:
 
@@ -78,7 +78,7 @@ sequenceDiagram
     Note over Client, Tools: Agent remains accessible<br/>via agent_id for further clarifications
 ```
 
-### Schema-Guided Reasoning Capabilities:
+## 🤖 Schema-Guided Reasoning Capabilities:
 
 1. **🤔 Clarification** - clarifying questions when unclear
 2. **📋 Plan Generation** - research plan creation

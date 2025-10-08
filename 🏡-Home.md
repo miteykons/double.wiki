@@ -1,4 +1,4 @@
-# SGR Deep Research
+## 📄 SGR Deep Research
 
 > **Production-ready Schema-Guided Reasoning for automated research**
 

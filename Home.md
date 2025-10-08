@@ -1,67 +1,49 @@
 # SGR Deep Research
 
-> _This wiki contains the complete documentation for SGR Deep Research. To contribute, submit a Pull Request._
+> **Production-ready Schema-Guided Reasoning for automated research**
 
-## Welcome to SGR Deep Research!
+SGR Deep Research is an open source, community-driven framework for automated research using Schema-Guided Reasoning (SGR). Unlike traditional AI agents that struggle with decision-making, SGR forces structured reasoning, making it reliable even with smaller language models.
 
-SGR Deep Research is an open source, community-driven framework for automated research using Schema-Guided Reasoning.
+## 🚀 Quick Start
 
-* You'll need **Python 3.8+** to install SGR Deep Research. Run `python --version` to check if you have it:  
-  ```bash
-  $ python --version  
-  Python 3.8.10
-  ```
-* If you see `command not found` you don't have Python installed. See [Installing Python](Installing-Python) for instructions.
-* Once you have Python, you can install SGR Deep Research by simply running one of these commands:  
-  | Method    | Command                                                                                         |  
-  | --------- | ----------------------------------------------------------------------------------------------- |  
-  | **pip**   | `pip install -e .`                                                                              |  
-  | **uv**    | `uv sync`                                                                                       |  
-  | **docker**| `docker-compose up -d`                                                                          |  
-  **NOTE: Make sure to configure your API keys in `config.yaml` first.**
-* Alternatively, you can use Docker for easy deployment:  
-  | Method    | Command                                        |  
-  | --------- | ---------------------------------------------- |  
-  | **docker**| `docker-compose up -d`                        |  
-  | **build** | `docker build -t sgr-research .`              |
+**New to SGR?** → [🚀 SGR: Quick Start](🚀-SGR:-Quick-Start)  
+**Need to configure?** → [⚙️ SGR: Configuration](⚙️-SGR:-Configuration)  
+**Want to see it in action?** → [👀 SGR: Demonstration](👀-SGR:-Demonstration)
 
-## Getting started
+## 📚 Documentation
 
-Once SGR Deep Research is installed:
+### Getting Started
+- [🚀 SGR: Quick Start](🚀-SGR:-Quick-Start) - Get up and running
+- [⚙️ SGR: Configuration](⚙️-SGR:-Configuration) - Setup options
+- [📊 SGR: Summary table](📊-SGR:-Summary-table) - Understanding agents
 
-* Take a look at the most common questions and gotchas in the [FAQ](FAQ).
-* Get a quick summary of the available agents: [Agent Types](Agent-Types).
-* Take a look at our [API Reference](API-Reference) and [Integration Examples](Integration-Examples).
-* If you need more, you can look at [Advanced Configuration](Advanced-Configuration). **Take caution, these are advanced topics.**
-* Have a look at the [Cheatsheet](Cheatsheet) for other SGR Deep Research tricks.
+### Development
+- [🔌 SGR: Description API](🔌-SGR:-Description-API) - Complete API docs
+- [📚 SGR: Integration & Examples](📚-SGR:-Integration-&-Examples) - Code examples
+- [📊 SGR: Agent's Workflow](📊-SGR:-Agent's-Workflow) - How agents work
 
-## Advanced topics
+### Advanced
+- [🧠 SGR vs Function Calling: When to Use Each Approach](🧠-SGR-vs-Function-Calling:-When-to-Use-Each-Approach) - When to use what
+- [🚀 SGR: Future Development Plans](🚀-SGR:-Future-Development-Plans) - Roadmap
 
-* Having problems? Check out the [FAQ](FAQ) for common problems, or the [Troubleshooting](Troubleshooting) page for instructions on how to diagnose the issue.
-* Want to change stuff about SGR Deep Research? Learn about [Customization](Customization).
-* If you want to learn more, check out the [Resources](Resources) page for more information.
+## 📖 Project Documentation
 
-## Community
+Complete documentation is available directly in the project repository:
 
-[Telegram](https://t.me/sgr-community)
+**→ [View Full Documentation](https://github.com/miteykons/double)**
 
-* Read our user [Testimonials](Testimonials).
-* [Articles](Articles) Have you written a blog post/article that mentions SGR Deep Research?
-* And don't forget to follow us on [Twitter](https://twitter.com/sgr_research)!
+The repository contains:
+- **README.md** - Project overview and quick start
+- **CONTRIBUTING.md** - How to contribute
+- **SECURITY.md** - Security policy
+- **docs/** - Additional documentation files
 
-# Навигация по документации
+## 🤝 Community
 
-* [README](https://github.com/miteykons/double?tab=readme-ov-file) с общей информацией по проекту
-* [Нормы поведения](https://github.com/miteykons/double?tab=coc-ov-file) в сообществе
-* Если хочешь внести свой [вклад](https://github.com/miteykons/double?tab=contributing-ov-file) 
-* [Лицензия](https://github.com/miteykons/double?tab=License-1-ov-file) 
-* [Безопасность](https://github.com/miteykons/double?tab=security-ov-file)
+- **Issues** → [GitHub Issues](https://github.com/miteykons/double/issues)
+- **Chat** → [@sgr-community](https://t.me/sgr-community)
+- **Contribute** → [CONTRIBUTING.md](https://github.com/miteykons/double/blob/main/CONTRIBUTING.md)
 
-## Help out!
+---
 
-Want to contribute?
-
-We are looking for Volunteers of all skill levels.
-
-Check out our [Contributing Rule](https://github.com/miteykons/double?tab=contributing-ov-file)
-
+*Built with ❤️ by the neuraldeep community*
